@@ -23,15 +23,12 @@ Qt Text Editor — це простий настільний застосунок
 
 ## Структура проєкту
 project/
-│
+├── CMakeLists.txt (або файл .pro)
 ├── main.cpp
 ├── mainwindow.cpp
 ├── mainwindow.h
 ├── mainwindow.ui
-├── CMakeLists.txt / .pro
-│
-├── resources
-│
+├── resources/
 └── README.md
 
 ## Як запустити проєкт
